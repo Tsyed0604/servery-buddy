@@ -1,0 +1,16 @@
+{
+  "name": "servery-buddy",
+  "productName": "Servery Buddy",
+  "version": "1.0.0",
+  "description": "Canteen chatbot for Constructor University Bremen (Scolarest serveries)",
+  "main": "app/main.js",
+  "scripts": {
+    "start": "electron app",
+    "build:win": "electron-packager app \"Servery Buddy\" --platform=win32 --arch=x64 --out=dist --overwrite"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "^45.5.0"
+  },
+  "license": "MIT"
+}
